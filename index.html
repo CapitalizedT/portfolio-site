@@ -8,27 +8,41 @@
 
     <title>Tafari Dixon | IT & Cloud Engineering Portfolio</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="design.css">
 </head>
 
 <body>
+   
+<header>
+    <nav>
+        <div class="logo">TAFARI DIXON</div>
 
-    <header>
-        <nav>
-            <div class="logo">TAFARI DIXON</div>
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#expertise">Expertise</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
     <main>
 
@@ -38,7 +52,7 @@
         <p class="hero-label">IT PROFESSIONAL | CLOUD & INFRASTRUCTURE</p>
 
         <h1>
-            Hello, I'm <span class="highlight">Tafari Dixon</span>
+         <span class="highlight">Tafari Dixon</span>
         </h1>
 
         <h2>
@@ -209,165 +223,338 @@
 
 </section>
 
-        <section id="projects">
-            <h2>Projects & Technical Initiatives</h2>
+<section id="projects">
+    <h2>Projects & Technical Initiatives</h2>
+
+    <p>
+        A collection of infrastructure engineering projects and technical
+        initiatives focused on cloud platforms, systems administration,
+        automation, monitoring, and operational improvement.
+    </p>
+
+    <div class="projects-container">
+
+        <!-- Azure infrastructure and Terraform project -->
+        <div class="project-card">
+            <p class="project-category">CLOUD INFRASTRUCTURE</p>
+            <h3>Villestar Infrastructure</h3>
 
             <p>
-                Practical infrastructure projects and technical initiatives
-                demonstrating engineering, automation, and troubleshooting skills.
+                An enterprise-style Azure infrastructure environment
+                provisioned with Terraform. Demonstrates infrastructure
+                as code, cloud networking, identity and access management,
+                security controls, and centralized monitoring.
             </p>
 
-            <div class="projects-container">
+            <div class="skill-tags">
+                <span>Microsoft Azure</span>
+                <span>Terraform</span>
+                <span>Azure CLI</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
 
-                <div class="project-card">
-                    <h3>Villestar-Infrastructure</h3>
+            <a href="https://github.com/CapitalizedT/Villestar-Infrastructure"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project
+            </a>
+        </div>
 
-                    <p>
-                        An enterprise-style Azure infrastructure environment
-                        built using Terraform. Focuses on infrastructure
-                        provisioning, networking, identity, security,
-                        and monitoring.
-                    </p>
+<!-- Personal portfolio website -->
+        <div class="project-card">
+            <p class="project-category">WEB DEVELOPMENT</p>
+            <h3>Personal Portfolio Website</h3>
 
-                    <p>Technologies: Microsoft Azure, Terraform, Git, GitHub</p>
+            <p>
+                A responsive personal portfolio website developed from scratch
+                to showcase my infrastructure engineering experience, cloud
+                projects, technical skills, and professional background.
+            </p>
 
-                    <a href="#">View Project</a>
+              <div class="skill-tags">
+                 <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Git</span>
+                <span>GitHub</span>
+             </div>
+
+    <a href="https://github.com/CapitalizedT/portfolio-site"
+       target="_blank"
+       rel="noopener noreferrer">
+        View Source Code
+    </a>
+</div>
+
+            <a href="#projects">Project Details</a>
+        </div>
+
+            <a href="#experience">Learn More</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience" class="section-container">
+
+    <div class="section-heading">
+        <p class="section-label">CAREER HISTORY</p>
+        <h2>Professional Experience</h2>
+        <p>
+            My professional experience across infrastructure operations,
+            systems administration, technical support, and IT services.
+        </p>
+    </div>
+
+    <div class="experience-container">
+
+        <div class="experience-card">
+            <div class="experience-header">
+                <div>
+                    <h3>Infrastructure Operations and Remediation Technician</h3>
+                    <h4>Integris</h4>
                 </div>
+                <span class="experience-date">2024 – Present</span>
+            </div>
 
-                <div class="project-card">
-                    <h3>Azure Networking & VM Administration Lab</h3>
+            <ul>
+                <li>Support 30+ client environments weekly, troubleshooting Windows Server, Active Directory, networking, and endpoint infrastructure.</li>
+                <li>Investigate and resolve 25+ infrastructure incidents per week, including AD replication, DNS/RPC, DFSR, and server issues.</li>
+                <li>Perform 40+ server and endpoint diagnostics weekly using PowerShell, RMM, Auvik, and Windows diagnostic tools.</li>
+                <li>Automate recurring remediation tasks, eliminating 10+ hours of manual maintenance per month through RMM and PowerShell.</li>
+            </ul>
+        </div>
 
-                    <p>
-                        Hands-on Azure networking and virtual machine
-                        administration involving virtual networks,
-                        subnets, Network Security Groups, VNet peering,
-                        and connectivity troubleshooting.
-                    </p>
-
-                    <p>Technologies: Azure VMs, VNets, NSGs, Network Watcher</p>
-
-                    <a href="#">View Project</a>
+        <div class="experience-card">
+            <div class="experience-header">
+                <div>
+                    <h3>Special Services Engineer</h3>
+                    <h4>Integris</h4>
                 </div>
+                <span class="experience-date">June 2024 – October 2024</span>
+            </div>
 
-                <div class="project-card">
-                    <h3>Infrastructure Monitoring & Alert Optimization</h3>
+            <ul>
+                <li>Provided remote technical support for 15+ users daily, diagnosing workstation, Microsoft 365, hardware, network, and Active Directory issues.</li>
+                <li>Achieved 92% customer satisfaction across 20+ surveys through clear communication and professional remote support.</li>
+                <li>Created and maintained knowledge base articles covering common troubleshooting procedures.</li>
+            </ul>
+        </div>
 
-                    <p>
-                        Infrastructure monitoring and troubleshooting
-                        across multiple client environments, focusing on
-                        recurring alerts, root-cause identification,
-                        and automation of repetitive operational tasks.
-                    </p>
-
-                    <p>Technologies: RMM, Auvik, PowerShell, Bash</p>
-
-                    <a href="#experience">Learn More</a>
+        <div class="experience-card">
+            <div class="experience-header">
+                <div>
+                    <h3>Information Technology Specialist</h3>
+                    <h4>Natchitoches Parish Sheriff's Office</h4>
                 </div>
-
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2>Professional Experience</h2>
-
-            <div class="experience-card">
-
-                <h3>Infrastructure Operations and Remediation Technician</h3>
-                <h4>Integris | 2024 – Present</h4>
-
-                <ul>
-                    <li>Support 30+ client environments weekly, troubleshooting Windows Server, Active Directory, networking, and endpoint infrastructure.</li>
-
-                    <li>Investigate and resolve 25+ infrastructure incidents per week, including AD replication, DNS/RPC, DFSR, and server issues.</li>
-
-                    <li>Perform 40+ server and endpoint diagnostics weekly using PowerShell, RMM, Auvik, and Windows diagnostic tools.</li>
-
-                    <li>Automate recurring remediation tasks, eliminating 10+ hours of manual maintenance per month through RMM and PowerShell.</li>
-                </ul>
-
+                <span class="experience-date">2023 – May 2024</span>
             </div>
 
-            <div class="experience-card">
+            <ul>
+                <li>Generated daily KPI reports to support management decision-making and operational efficiency.</li>
+                <li>Conducted cybersecurity awareness training for 15+ employees.</li>
+                <li>Triaged and resolved 50+ software incidents weekly.</li>
+                <li>Provided technical support to 30+ employees weekly across critical software applications and systems.</li>
+            </ul>
+        </div>
 
-                <h3>Special Services Engineer</h3>
-                <h4>Integris | June 2024 – October 2024</h4>
+    </div>
+</section>
+ 
+<section id="certifications" class="section-container">
 
-                <ul>
-                    <li>Provided remote technical support for 15+ users daily, diagnosing workstation, Microsoft 365, hardware, network, and Active Directory issues.</li>
+    <div class="section-heading">
+        <p class="section-label">PROFESSIONAL DEVELOPMENT</p>
+        <h2>Certifications</h2>
+        <p>
+            Industry certifications demonstrating knowledge across
+            cloud computing, infrastructure, networking, and IT operations.
+        </p>
+    </div>
 
-                    <li>Achieved 92% customer satisfaction across 20+ surveys through clear communication and professional remote support.</li>
+    <div class="certifications-container">
 
-                    <li>Created and maintained knowledge base articles covering common troubleshooting procedures.</li>
-                </ul>
-
+        <div class="certification-card">
+            <div class="certification-icon">AZ</div>
+            <div class="certification-info">
+                <h3>Microsoft</h3>
+                <p>Azure Administrator Associate AZ-104</p>
             </div>
+        </div>
 
-            <div class="experience-card">
-
-                <h3>Information Technology Specialist</h3>
-                <h4>Natchitoches Parish Sheriff's Office | 2023 – May 2024</h4>
-
-                <ul>
-                    <li>Generated daily KPI reports to support management decision-making and operational efficiency.</li>
-
-                    <li>Conducted cybersecurity awareness training for 15+ employees.</li>
-
-                    <li>Triaged and resolved 50+ software incidents weekly.</li>
-
-                    <li>Provided technical support to 30+ employees weekly across critical software applications and systems.</li>
-                </ul>
-
+        <div class="certification-card">
+            <div class="certification-icon">IT</div>
+            <div class="certification-info">
+                <h3>CompTIA</h3>
+                <p>A+, Network+, Server+, Linux+</p>
             </div>
-        </section>
+        </div>
 
-        <section id="certifications">
-            <h2>Certifications</h2>
-
-            <div class="certification-card">
-                <h3>Microsoft Certified: Azure Administrator Associate</h3>
-                <p>Microsoft AZ-104</p>
+        <div class="certification-card">
+            <div class="certification-icon">AWS</div>
+            <div class="certification-info">
+                <h3>Amazon Web Services</h3>
+                <p>AWS Certified Cloud Practitioner</p>
             </div>
+        </div>
 
-            <div class="certification-card">
-                <h3>CompTIA Certifications</h3>
-                <p>CompTIA A+, Network+, Server+, and Linux+</p>
-            </div>
+    </div>
+</section>
 
-            <div class="certification-card">
-                <h3>AWS Certified Cloud Practitioner</h3>
-                <p>Amazon Web Services</p>
-            </div>
+<section id="education" class="section-container">
 
-        </section>
+    <div class="section-heading">
+        <p class="section-label">ACADEMIC BACKGROUND</p>
+        <h2>Education</h2>
+    </div>
 
-        <section id="education">
-            <h2>Education</h2>
+    <div class="education-container">
 
-            <div class="education-card">
+        <div class="education-card">
+            <div class="education-icon">EDU</div>
+
+            <div class="education-info">
                 <h3>Bachelor's in Computer Information Systems</h3>
-                <p>Northwestern State University of Louisiana</p>
-                <p>Natchitoches, Louisiana | 2020 – 2024</p>
+
+                <h4>Northwestern State University of Louisiana</h4>
+
+                <p>Natchitoches, Louisiana</p>
+
+                <span class="education-date">2020 – 2024</span>
             </div>
+        </div>
 
-        </section>
+    </div>
+</section>
 
-        <section id="contact">
-            <h2>Let's Connect</h2>
+<section id="contact" class="section-container">
 
-            <p>
-                Interested in discussing infrastructure,
-                cloud engineering, technology, or professional opportunities?
-            </p>
+    <div class="section-heading">
+        <p class="section-label">GET IN TOUCH</p>
+        <h2>Let's Connect</h2>
 
-            <p>
-                San Antonio, Texas
-            </p>
+        <p>
+            Interested in discussing infrastructure engineering,
+            cloud technologies, IT operations, or professional opportunities?
+            I'd be glad to connect.
+        </p>
+    </div>
 
-            <a href="mailto:tafari.dixon@gmail.com">Email Me</a>
+    <div class="contact-container">
 
-            <a href="https://linkedin.com/in/tafaridixon" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <div class="contact-card">
+            <div class="contact-icon">@</div>
 
-        </section>
+            <div class="contact-info">
+                <h3>Email</h3>
+                <a href="mailto:tafari.dixon@gmail.com">
+                    tafari.dixon@gmail.com
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">in</div>
+
+            <div class="contact-info">
+                <h3>LinkedIn</h3>
+                <a href="https://linkedin.com/in/tafaridixon"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">GH</div>
+
+            <div class="contact-info">
+                <h3>GitHub</h3>
+                <a href="https://github.com/CapitalizedT"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View My GitHub
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">LOC</div>
+
+            <div class="contact-info">
+                <h3>Location</h3>
+                <p>San Antonio, Texas</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="section-container">
+
+    <div class="section-heading">
+        <p class="section-label">GET IN TOUCH</p>
+        <h2>Let's Connect</h2>
+
+        <p>
+            Interested in discussing infrastructure engineering,
+            cloud technologies, IT operations, or professional opportunities?
+            I'd be glad to connect.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <div class="contact-icon">@</div>
+
+            <div class="contact-info">
+                <h3>Email</h3>
+                <a href="mailto:tafari.dixon@gmail.com">
+                    tafari.dixon@gmail.com
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">in</div>
+
+            <div class="contact-info">
+                <h3>LinkedIn</h3>
+                <a href="https://linkedin.com/in/tafaridixon"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">GH</div>
+
+            <div class="contact-info">
+                <h3>GitHub</h3>
+                <a href="https://github.com/CapitalizedT"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View My GitHub
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">LOC</div>
+
+            <div class="contact-info">
+                <h3>Location</h3>
+                <p>San Antonio, Texas</p>
+            </div>
+        </div>
+
+    </div>
+</section>
 
     </main>
 
